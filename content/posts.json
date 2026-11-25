@@ -1,5 +1,126 @@
 [
   {
+    "slug": "how-to-read-a-motorcycle-vin",
+    "title": "How to read a motorcycle VIN",
+    "category": "Guides",
+    "date": "2026-11-25",
+    "read": 6,
+    "image": "how-to-read-a-motorcycle-vin",
+    "alt": "Close-up of a motorcycle's steering head area with clocks, handlebar and fuel tank",
+    "excerpt": "A motorcycle VIN is a 17-character code, usually stamped on the steering head, that identifies the maker, the model and the individual bike. Here is what each part means and how to use it when buying, selling or keeping records.",
+    "meta": "A motorcycle VIN is a 17-character code on the steering head. Learn what each section means, how to find the model year, and how to check it before buying.",
+    "body": [
+      {
+        "p": "A motorcycle VIN (vehicle identification number) is a 17-character code, usually stamped into the frame at the steering head, that identifies who made the bike, what kind of bike it is and which individual machine you are looking at. Reading it is simple once you know it splits into three parts: the first three characters name the maker, the next six describe the model, and the last eight identify this particular bike, often including its model year."
+      },
+      {
+        "p": "You do not need to decode every character to get value from it. Knowing where to find it, how to check it matches the paperwork and how to pull out the model year covers most of what riders need, especially when buying a used bike."
+      },
+      {
+        "h": "Where to find the VIN on a motorcycle"
+      },
+      {
+        "ul": [
+          "Steering head: the most common place. Turn the bars to full lock and look on the side of the frame tube just behind the headstock.",
+          "Frame plate: many bikes also carry a riveted plate or sticker on the frame near the steering head, showing the VIN alongside weights and the build date.",
+          "Registration and ownership documents: the VIN should appear exactly on the logbook, title or registration certificate for the bike.",
+          "Insurance documents and dealer service records often include it too."
+        ]
+      },
+      {
+        "p": "The engine number is a different code, stamped on the crankcase, and is not the VIN. It is still worth noting down, because a buyer or insurer may ask for both and a mismatch with the documents can be a warning sign."
+      },
+      {
+        "h": "The three parts of a VIN"
+      },
+      {
+        "p": "Since the early 1980s, road vehicles in most markets have used a 17-character VIN based on an international standard. The letters I, O and Q are not used, so they cannot be mistaken for the numbers 1 and 0."
+      },
+      {
+        "ul": [
+          "Characters 1 to 3, the world manufacturer identifier: the country or region and the maker. The first character usually shows the region where the bike was built.",
+          "Characters 4 to 9, the vehicle descriptor section: the model line, engine type, body or frame type and similar details, coded in a way each maker defines. In North America, character 9 is a check digit calculated from the rest of the VIN to catch errors and tampering.",
+          "Characters 10 to 17, the vehicle identifier section: character 10 is usually the model year, character 11 often shows the factory, and the last six are the bike's serial number."
+        ]
+      },
+      {
+        "p": "The exact meaning of characters 4 to 8 varies from maker to maker, so do not guess at them. If you need the detail, the maker's dealer network, a model-specific owners' club or a reputable online VIN decoder for your market can tell you what they mean for your bike."
+      },
+      {
+        "h": "How to find the model year"
+      },
+      {
+        "p": "Character 10 is the model year code on bikes built for North America, and many makers use the same system worldwide. On some bikes built only for other markets, character 10 may not follow this pattern, so always check it against the documents and the frame plate's build date."
+      },
+      {
+        "ul": [
+          "2001 to 2009: the numbers 1 to 9.",
+          "2010 to 2017: A, B, C, D, E, F, G, H.",
+          "2018 to 2026: J, K, L, M, N, P, R, S, T.",
+          "The letters I, O, Q, U and Z and the number 0 are never used for the year, and the cycle repeats every 30 years, so an A can mean 1980 or 2010. The rest of the VIN and the bike itself make it obvious which."
+        ]
+      },
+      {
+        "p": "Remember that the model year and the date of first registration are not always the same. A bike built late in one year may be sold as the next year's model, and an unsold bike can sit in a showroom for a year or more before it is first registered."
+      },
+      {
+        "h": "Worked example: reading a VIN step by step"
+      },
+      {
+        "p": "Take an imaginary VIN, ABC12D3E4L5012345, just to show the structure."
+      },
+      {
+        "ul": [
+          "ABC: the world manufacturer identifier, telling you the maker and region.",
+          "12D3E4: the model and engine details, decoded with the maker's own tables. In North America, the last of these, the 4, would be the check digit.",
+          "L: the model year code, which points to 2020.",
+          "5: often the assembly plant.",
+          "012345: the serial number of this individual bike."
+        ]
+      },
+      {
+        "p": "If the seller says the bike is a 2019 model and the documents say 2020, character 10 and the frame plate help settle it. If the VIN on the frame and the one on the documents differ by even one character, stop and find out why before going any further."
+      },
+      {
+        "h": "Checking a VIN before you buy"
+      },
+      {
+        "p": "The VIN is the single most useful thing to check on a used bike, and it only takes a couple of minutes. Our [used motorcycle checklist](/blog/buying-a-used-motorcycle-checklist) covers the rest of the inspection."
+      },
+      {
+        "ul": [
+          "Read the VIN on the frame yourself, in good light, and photograph it.",
+          "Compare it character by character with the registration or ownership documents, not just the first and last few.",
+          "Look for signs of tampering: scratches, grinding, uneven or misaligned characters, fresh paint or filler around the stamping, or a frame plate held on with non-original fixings.",
+          "Check the engine number on the crankcase against the documents where it is recorded.",
+          "Use your country's official vehicle check or a paid history check to look for outstanding finance, theft records and write-offs.",
+          "Make sure the model year and model match what is being advertised."
+        ]
+      },
+      {
+        "h": "Common mistakes"
+      },
+      {
+        "ul": [
+          "Confusing the engine number with the VIN, or only checking one of them.",
+          "Comparing just the last few characters, which a cloned identity can easily match.",
+          "Reading the letter O or I in a VIN, when those letters are never used and the character is really a 0 or 1.",
+          "Assuming the model year code is the same as the year of first registration.",
+          "Trusting an online decoder's model details without checking them against the bike and its documents."
+        ]
+      },
+      {
+        "h": "Keep the VIN with your records"
+      },
+      {
+        "p": "Once you own the bike, note the VIN and engine number in your records and keep a clear photo of the stamping. It helps with insurance, theft reports, ordering the right parts and selling later, when a tidy file adds real value, as our post on [service history and resale value](/blog/service-history-motorcycle-resale-value) explains. The [printable maintenance log](/printable-motorcycle-maintenance-log) has space for both numbers at the top, and our checklist for [what to do after buying a used motorcycle](/blog/what-to-do-after-buying-a-used-motorcycle) covers the other first jobs."
+      },
+      {
+        "p": "For more explainers like this, browse our [motorcycle guides](/blog/guides). And if you would like the rest of the bike's history in one place, [MotoLog](/motorcycle-maintenance-app) logs your mileage and services and shows each job as due soon or overdue. You can get the app in the box just below."
+      }
+    ]
+  },
+  {
     "slug": "how-long-does-motorcycle-gear-last",
     "title": "How long does motorcycle gear last?",
     "category": "Gear",
