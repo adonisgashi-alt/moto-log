@@ -1,5 +1,130 @@
 [
   {
+    "slug": "how-often-change-motorcycle-spark-plugs",
+    "title": "How often to change motorcycle spark plugs?",
+    "category": "Maintenance",
+    "date": "2026-11-27",
+    "read": 5,
+    "image": "how-often-change-motorcycle-spark-plugs",
+    "alt": "Rider crouching beside an adventure motorcycle in a dim garage, working on the engine with a socket set",
+    "excerpt": "Most motorcycles need new spark plugs somewhere between 10,000 and 40,000 km, depending on the engine and the type of plug. Here is how to find your interval, spot worn plugs and plan the job.",
+    "meta": "Motorcycle spark plugs usually last 10,000 to 40,000 km, depending on plug type and engine. See typical intervals, warning signs and how to plan the job.",
+    "body": [
+      {
+        "p": "Most motorcycles need new spark plugs somewhere between about 10,000 and 40,000 km (6,000 to 25,000 miles), and your owner's manual gives the exact figure for your engine. Standard nickel plugs sit at the shorter end of that range, while the iridium or platinum plugs fitted to many modern bikes last much longer."
+      },
+      {
+        "p": "Unlike oil or brake fluid, spark plugs wear mainly with distance and engine running time, not with the calendar. So the job is easy to plan once you know your interval and your odometer reading, and easy to forget if you do not write it down."
+      },
+      {
+        "h": "Typical spark plug intervals"
+      },
+      {
+        "p": "These are broad working ranges to help you sense-check your manual. Always follow the maker's figure and the plug type it specifies, because the right plug for one engine can be wrong for another."
+      },
+      {
+        "ul": [
+          "Small singles and older air-cooled bikes with standard plugs: often every 6,000 to 12,000 km, and sometimes checked at every service.",
+          "Two-stroke engines: much shorter, often a few thousand kilometres, and sooner if the bike is ridden hard or off road.",
+          "Modern road bikes with standard nickel plugs: commonly 12,000 to 20,000 km.",
+          "Modern bikes with iridium or platinum plugs: often 24,000 to 40,000 km, and on some models longer still.",
+          "Off-road and competition bikes: usually by engine hours rather than distance, following the maker's schedule."
+        ]
+      },
+      {
+        "p": "If you are not sure which plugs are fitted, the part number is printed on the ceramic insulator. A quick search of that number tells you whether it is a standard or a long-life plug, and the plug maker's own guidance gives a rough life to compare with your manual."
+      },
+      {
+        "h": "Signs your spark plugs need attention"
+      },
+      {
+        "p": "Worn plugs rarely fail suddenly. More often the engine gets gradually harder to start and a little less smooth, which is easy to blame on the weather or the fuel."
+      },
+      {
+        "ul": [
+          "Harder starting, especially when the engine is cold.",
+          "A misfire or stutter under acceleration, or a rough, uneven idle.",
+          "Hesitation when you open the throttle at low revs.",
+          "Fuel consumption creeping up with no change in how you ride. Our guide to [working out fuel consumption](/blog/how-to-work-out-motorcycle-fuel-consumption) shows how to spot this early.",
+          "A warning light for engine management on bikes that detect misfires."
+        ]
+      },
+      {
+        "p": "None of these signs prove the plugs are at fault, as fuel, air filter and ignition problems can feel the same. But if the plugs are near or past their interval, they are the cheapest place to start."
+      },
+      {
+        "h": "Reading an old spark plug"
+      },
+      {
+        "p": "The tip of a plug you take out tells you a lot about how the engine has been running. Compare each one in good light."
+      },
+      {
+        "ul": [
+          "Light tan or grey deposits: normal. The engine is running well, and the plug is simply worn.",
+          "Dry black soot: running rich, lots of short trips, a choked [air filter](/blog/motorcycle-air-filter-when-to-clean-or-replace) or lots of idling.",
+          "Wet, oily deposits: oil getting into the cylinder, which needs looking into.",
+          "White, glazed or blistered tip: running hot or lean, which can damage the engine and needs checking by a mechanic.",
+          "Rounded, worn-away electrodes: the plug has simply done its distance."
+        ]
+      },
+      {
+        "p": "On a multi-cylinder engine, one plug that looks very different from the others points to a problem with that cylinder, such as a faulty coil or injector, rather than with the plugs in general."
+      },
+      {
+        "h": "Worked example: planning the next change"
+      },
+      {
+        "p": "Say your manual gives a 12,000 km interval for standard plugs, and they were last changed at 18,500 km. Your bike now shows 27,000 km, and you ride about 6,000 km a year."
+      },
+      {
+        "ul": [
+          "Next change due at: 18,500 plus 12,000, which is 30,500 km.",
+          "Distance left: 30,500 minus 27,000, which is 3,500 km.",
+          "At 6,000 km a year, that is roughly seven months of riding.",
+          "If your air filter is due at 30,000 km, do both together. On many bikes the tank and airbox have to come off to reach the plugs, so combining jobs saves most of the labour.",
+          "Set a reminder for around 29,500 km so you have time to order the correct plugs."
+        ]
+      },
+      {
+        "p": "The [service due calculator](/service-due-calculator) works this out for you from your last change and your interval, and the [service intervals cheat sheet](/blog/motorcycle-service-intervals-cheat-sheet) shows which other jobs tend to fall around the same time."
+      },
+      {
+        "h": "Changing them yourself"
+      },
+      {
+        "p": "On a single or twin with easy access, changing plugs is a good home job with a plug socket, an extension and ideally a torque wrench. On many four-cylinder bikes the plugs sit deep under the tank and airbox, and the job takes far longer, which is why many riders leave it to the next major service."
+      },
+      {
+        "ul": [
+          "Work on a cold engine and blow away dirt from around the plugs before removing them, so nothing falls into the cylinder.",
+          "Remove and refit one plug at a time so the leads or coils go back on the right cylinder.",
+          "Check the gap on standard plugs against the manual. Do not try to adjust the gap on fine-wire iridium plugs by levering the centre electrode.",
+          "Start each new plug by hand to avoid cross-threading, especially in aluminium heads.",
+          "Tighten to the torque in the manual or the plug maker's instructions. Too loose can overheat the plug, too tight can damage the thread.",
+          "Note the date, the odometer reading and the plug part number in your records."
+        ]
+      },
+      {
+        "p": "A plug socket is worth adding to a [basic motorcycle toolkit](/blog/basic-motorcycle-toolkit-every-rider-should-own) if your bike allows easy access."
+      },
+      {
+        "h": "Common mistakes"
+      },
+      {
+        "ul": [
+          "Fitting a plug with the wrong heat range or thread reach because it was the closest match on the shelf.",
+          "Overtightening without a torque wrench, which can strip threads in the cylinder head.",
+          "Changing plugs to cure a misfire that is really caused by a coil, cap or fuel problem.",
+          "Assuming long-life plugs never need checking, then finding one has failed early.",
+          "Not recording the change, so the next interval becomes a guess."
+        ]
+      },
+      {
+        "p": "For more jobs like this, browse our [maintenance guides](/blog/maintenance). And if you would rather not keep the numbers in your head, [MotoLog](/motorcycle-maintenance-app) lets you log your mileage and set a service by distance, then shows it as due soon or overdue. You can get the app in the box just below."
+      }
+    ]
+  },
+  {
     "slug": "how-to-read-a-motorcycle-vin",
     "title": "How to read a motorcycle VIN",
     "category": "Guides",

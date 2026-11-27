@@ -18,17 +18,18 @@
 
 ## Blog topics
 
+- [Motorcycle maintenance guides](https://www.moto-log.app/blog/maintenance): Oil, chains, tyres, brakes, batteries and storage: practical guides to the jobs that keep a motorcycle running well, and how often to do them.
 - [Motorcycle guides](https://www.moto-log.app/blog/guides): Plain-English explainers for riders: service intervals, warning lights, tyre markings, fluids and more.
 - [Motorcycle gear and tools guides](https://www.moto-log.app/blog/gear): How to choose a helmet, jacket, gloves and boots that fit and protect you, plus the basic toolkit every rider should own.
 - [Motorcycle safety checks](https://www.moto-log.app/blog/safety): Pre-ride checks, brakes and the small habits that catch problems before they turn into a breakdown or a crash.
 - [Motorcycle mileage and fuel guides](https://www.moto-log.app/blog/mileage): How to track your odometer, work out fuel consumption and read what a bike's mileage really tells you when you buy, sell or service it.
 - [Buying and selling a motorcycle](https://www.moto-log.app/blog/buying-selling): What to check before you pay for a used bike, how to price and sell your own, and why a clear service history is worth real money.
 - [Motorcycle trip planning guides](https://www.moto-log.app/blog/trips): Planning routes, packing the bike, riding in a group and handling a breakdown far from home, so the trip is about the road.
-- [Motorcycle maintenance guides](https://www.moto-log.app/blog/maintenance): Oil, chains, tyres, brakes, batteries and storage: practical guides to the jobs that keep a motorcycle running well, and how often to do them.
 - [Motorcycle riding skills](https://www.moto-log.app/blog/riding-skills): Practical drills and techniques to ride more smoothly and safely, from slow-speed control to wet roads.
 
 ## Blog articles
 
+- [How often to change motorcycle spark plugs?](https://www.moto-log.app/blog/how-often-change-motorcycle-spark-plugs): Most motorcycles need new spark plugs somewhere between 10,000 and 40,000 km, depending on the engine and the type of plug. Here is how to find your interval, spot worn plugs and plan the job.
 - [How to read a motorcycle VIN](https://www.moto-log.app/blog/how-to-read-a-motorcycle-vin): A motorcycle VIN is a 17-character code, usually stamped on the steering head, that identifies the maker, the model and the individual bike. Here is what each part means and how to use it when buying, selling or keeping records.
 - [How long does motorcycle gear last?](https://www.moto-log.app/blog/how-long-does-motorcycle-gear-last): Most riding kit lasts somewhere between three and ten years, depending on what it is, how often you ride and how you look after it. Here is a realistic lifespan for each piece and the signs it is time to replace it.
 - [How cold is too cold to ride a motorcycle?](https://www.moto-log.app/blog/how-cold-is-too-cold-to-ride-a-motorcycle): There is no single cut-off, but riding gets noticeably riskier below about 5°C and seriously risky near freezing, when ice becomes likely. Here is how to judge the day, the road and yourself.
