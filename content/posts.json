@@ -1,5 +1,142 @@
 [
   {
+    "slug": "what-do-the-numbers-on-motorcycle-oil-mean",
+    "title": "What do the numbers on motorcycle oil mean?",
+    "category": "Guides",
+    "date": "2026-12-09",
+    "read": 6,
+    "image": "what-do-the-numbers-on-motorcycle-oil-mean",
+    "alt": "Close-up of the finned cylinders and covers of an air-cooled motorcycle engine",
+    "excerpt": "The numbers on a motorcycle oil bottle, such as 10W-40, describe how thick the oil is when cold and when hot. The other codes, like JASO MA2 and API SL, tell you whether it suits a motorcycle engine and clutch.",
+    "meta": "10W-40 explained: what the W and both numbers mean, plus the JASO MA2 and API codes on motorcycle oil, and how to choose the right bottle for your bike.",
+    "body": [
+      {
+        "p": "The numbers on motorcycle oil, such as 10W-40, describe its viscosity: the first number with the W shows how easily it flows when the engine is cold, and the second number shows how thick it stays at normal running temperature. The lower the first number, the better it flows on a cold start, and the higher the second, the thicker it is once the engine is hot."
+      },
+      {
+        "p": "The rest of the label matters just as much. Codes like JASO MA2 and API SL tell you whether the oil is made for a motorcycle engine with a wet clutch and whether it meets a current quality standard. This guide explains each part of the label so you can pick the right bottle quickly."
+      },
+      {
+        "h": "Reading a grade like 10W-40"
+      },
+      {
+        "p": "Most motorcycle oils are multigrade, which means they behave like a thin oil when cold and a thicker oil when hot. The grade is written as two numbers separated by a W and a dash:"
+      },
+      {
+        "ul": [
+          "The W stands for winter, not weight. The number before it, such as 5, 10, 15 or 20, is a cold rating. A 5W oil flows more easily at low temperatures than a 15W oil, so it reaches the moving parts faster after a cold start.",
+          "The number after the dash, such as 30, 40, 50 or 60, is the viscosity at about 100°C, roughly the oil's working temperature. A 50 oil is thicker when hot than a 40 oil, and a 40 is thicker than a 30.",
+          "A single number with no W, such as SAE 40, is a monograde oil. It is rarely used in modern bikes, apart from some older or classic engines where the manual calls for it."
+        ]
+      },
+      {
+        "p": "A common misunderstanding is that a 10W-40 oil is thin like a 10 when cold. It is not: all oil is much thicker cold than hot. The cold number simply shows how it compares with other oils at low temperatures."
+      },
+      {
+        "h": "Common grades and where they are used"
+      },
+      {
+        "ul": [
+          "10W-40: the most common grade for road bikes, from small commuters to many large machines. Suits a wide range of climates.",
+          "10W-30: slightly thinner when hot. Some manufacturers specify it for certain engines, especially in cooler climates.",
+          "5W-40: flows more easily on cold starts while staying as thick as a 10W-40 when hot. Useful in cold climates and often found in fully synthetic oils.",
+          "15W-50 and 20W-50: thicker when hot. Often specified for air-cooled engines, older bikes and very hot climates.",
+          "20W-50 or straight 40 or 50: common in some classic and air-cooled cruisers, where the manual asks for it."
+        ]
+      },
+      {
+        "p": "These are typical uses, not rules. Always start with the grade in your owner's manual, which usually also shows which grades are acceptable at different outside temperatures."
+      },
+      {
+        "h": "JASO MA, MA2 and MB: the clutch code"
+      },
+      {
+        "p": "This is the code that matters most on a motorcycle and is easy to miss. Most motorcycles have a wet clutch that runs in the same oil as the engine and gearbox. Car oils often contain friction modifiers to reduce fuel use, and in a wet clutch those additives can make the clutch slip."
+      },
+      {
+        "ul": [
+          "JASO MA: suitable for wet clutches.",
+          "JASO MA1 and MA2: subcategories of MA. MA2 has the higher friction performance and is the one most modern bikes specify.",
+          "JASO MB: lower friction, intended mainly for scooters with automatic transmissions and a dry clutch. Do not use MB oil in a bike with a wet clutch unless the manual says it is fine."
+        ]
+      },
+      {
+        "p": "If the bottle shows only a car rating and no JASO code, or says energy conserving or resource conserving, it is not meant for a wet clutch motorcycle."
+      },
+      {
+        "h": "API and other quality codes"
+      },
+      {
+        "p": "The API code shows the quality standard the oil meets. For petrol engines the codes start with S, followed by a second letter that moves up the alphabet as standards are updated, for example SG, SJ, SL, SM and SN. A manual that asks for API SG or higher is satisfied by any later code, provided the oil also carries the right JASO rating for the clutch."
+      },
+      {
+        "p": "You may also see ACEA codes, which are European car standards, or a manufacturer's own approval. Treat these as extra information. For a motorcycle, the JASO code and the grade in your manual come first."
+      },
+      {
+        "h": "Mineral, semi-synthetic and fully synthetic"
+      },
+      {
+        "ul": [
+          "Mineral oil is refined from crude oil. It is the cheapest and is perfectly fine where the manual allows it, especially in older and simpler engines.",
+          "Semi-synthetic is a blend of mineral and synthetic base oils. It is a common middle ground for everyday road bikes.",
+          "Fully synthetic oil resists breaking down at high temperatures and flows better when cold. It suits high-revving and hard-working engines, but it does not let you skip oil changes unless the manufacturer says so."
+        ]
+      },
+      {
+        "p": "The type of base oil matters less than getting the grade, the JASO rating and the change interval right. Our guide on [how often to change motorcycle oil](/blog/how-often-change-motorcycle-oil) covers intervals and the signs that oil needs changing."
+      },
+      {
+        "h": "Worked example: reading a real label"
+      },
+      {
+        "p": "Say your manual asks for SAE 10W-40, API SL or higher, JASO MA2, and you are looking at a bottle labelled 10W-40, fully synthetic, API SN, JASO MA2. Here is how to check it:"
+      },
+      {
+        "ul": [
+          "Grade: 10W-40 matches the manual exactly.",
+          "API: SN is later than SL, so it meets the standard.",
+          "JASO: MA2 matches, so it is safe for the wet clutch.",
+          "Base oil: fully synthetic is acceptable, because the manual does not limit the type.",
+          "Result: a correct choice. A 10W-40 car oil marked API SN with no JASO code would match the numbers but could make the clutch slip, so it would be the wrong choice."
+        ]
+      },
+      {
+        "h": "Quick checklist before you buy"
+      },
+      {
+        "ul": [
+          "Grade matches the manual, or is listed as acceptable for your climate.",
+          "JASO MA or MA2 for a wet clutch, or MB only if the manual allows it.",
+          "API code is the same as or later than the manual's minimum.",
+          "Labelled for four-stroke motorcycles, not two-stroke oil.",
+          "Enough for a full change, including the filter, which usually needs a little extra.",
+          "Record the oil type and mileage after the change."
+        ]
+      },
+      {
+        "h": "Common mistakes"
+      },
+      {
+        "ul": [
+          "Using car oil with friction modifiers in a wet clutch bike.",
+          "Choosing a thicker oil to quieten an engine instead of finding the cause.",
+          "Mixing up four-stroke and two-stroke oil on a scooter or small bike.",
+          "Topping up with a different grade and forgetting which oil is in the engine.",
+          "Assuming synthetic oil means the change interval can be stretched."
+        ]
+      },
+      {
+        "p": "For a wider look at what every fluid in your bike does, see our guide to [motorcycle fluids](/blog/motorcycle-fluids-explained), and our [service intervals cheat sheet](/blog/motorcycle-service-intervals-cheat-sheet) shows when each one is usually due. There are more explainers in our [motorcycle guides](/blog/guides), and the [service due calculator](/service-due-calculator) works out when your next oil change falls."
+      },
+      {
+        "h": "Keep track of what is in your engine"
+      },
+      {
+        "p": "Writing down the oil grade and the mileage at every change saves guessing at the next top-up. [MotoLog](/motorcycle-maintenance-app) keeps your services and mileage in one place and reminds you when the next oil change is due soon or overdue. You can get it from the app box below."
+      }
+    ]
+  },
+  {
     "slug": "is-it-safe-to-ride-a-motorcycle-at-night",
     "title": "Is it safe to ride a motorcycle at night?",
     "category": "Safety",
@@ -506,7 +643,7 @@
     "date": "2026-11-27",
     "read": 5,
     "image": "how-often-change-motorcycle-spark-plugs",
-    "alt": "Rider crouching beside an adventure motorcycle in a dim garage, working on the engine with a socket set",
+    "alt": "Mechanic's hands working on the engine of a stripped-down motorcycle in a workshop",
     "excerpt": "Most motorcycles need new spark plugs somewhere between 10,000 and 40,000 km, depending on the engine and the type of plug. Here is how to find your interval, spot worn plugs and plan the job.",
     "meta": "Motorcycle spark plugs usually last 10,000 to 40,000 km, depending on plug type and engine. See typical intervals, warning signs and how to plan the job.",
     "body": [
