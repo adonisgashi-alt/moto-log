@@ -18,10 +18,10 @@
 
 ## Blog topics
 
+- [Motorcycle riding skills](https://www.moto-log.app/blog/riding-skills): Practical drills and techniques to ride more smoothly and safely, from slow-speed control to wet roads.
 - [Motorcycle guides](https://www.moto-log.app/blog/guides): Plain-English explainers for riders: service intervals, warning lights, tyre markings, fluids and more.
 - [Motorcycle safety checks](https://www.moto-log.app/blog/safety): Pre-ride checks, brakes and the small habits that catch problems before they turn into a breakdown or a crash.
 - [Motorcycle trip planning guides](https://www.moto-log.app/blog/trips): Planning routes, packing the bike, riding in a group and handling a breakdown far from home, so the trip is about the road.
-- [Motorcycle riding skills](https://www.moto-log.app/blog/riding-skills): Practical drills and techniques to ride more smoothly and safely, from slow-speed control to wet roads.
 - [Motorcycle maintenance guides](https://www.moto-log.app/blog/maintenance): Oil, chains, tyres, brakes, batteries and storage: practical guides to the jobs that keep a motorcycle running well, and how often to do them.
 - [Motorcycle gear and tools guides](https://www.moto-log.app/blog/gear): How to choose a helmet, jacket, gloves and boots that fit and protect you, plus the basic toolkit every rider should own.
 - [Motorcycle mileage and fuel guides](https://www.moto-log.app/blog/mileage): How to track your odometer, work out fuel consumption and read what a bike's mileage really tells you when you buy, sell or service it.
@@ -29,6 +29,7 @@
 
 ## Blog articles
 
+- [How do you ride a motorcycle on gravel?](https://www.moto-log.app/blog/how-to-ride-a-motorcycle-on-gravel): Riding on gravel feels unsettling at first, but a few habits make it manageable: slow down before you reach it, stay loose, keep a steady throttle and use the brakes gently and upright. Here is how to handle it, step by step.
 - [What do the numbers on motorcycle oil mean?](https://www.moto-log.app/blog/what-do-the-numbers-on-motorcycle-oil-mean): The numbers on a motorcycle oil bottle, such as 10W-40, describe how thick the oil is when cold and when hot. The other codes, like JASO MA2 and API SL, tell you whether it suits a motorcycle engine and clutch.
 - [Is it safe to ride a motorcycle at night?](https://www.moto-log.app/blog/is-it-safe-to-ride-a-motorcycle-at-night): Riding at night is riskier than riding in daylight, but most of the extra risk comes from a few things you can control: speed, lights, visor and fatigue. Here is how to make night rides safer.
 - [How do you take a motorcycle on a ferry?](https://www.moto-log.app/blog/how-to-take-a-motorcycle-on-a-ferry): Taking a motorcycle on a ferry is simple once you know the routine: book it as a motorcycle, arrive early, ride on slowly, and let the crew help you secure it. Here is what to expect at each step, plus a checklist to save.
