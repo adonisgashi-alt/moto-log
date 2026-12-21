@@ -1,5 +1,125 @@
 [
   {
+    "slug": "what-does-cc-mean-on-a-motorcycle",
+    "title": "What does cc mean on a motorcycle?",
+    "category": "Guides",
+    "date": "2026-12-21",
+    "read": 6,
+    "image": "what-does-cc-mean-on-a-motorcycle",
+    "alt": "Close-up of a modern motorcycle engine with a gold clutch cover, exhaust header and footpeg bracket",
+    "excerpt": "On a motorcycle, cc stands for cubic centimetres and measures the engine's displacement: the total volume its pistons sweep. Here is how it is worked out, what it tells you and what it does not.",
+    "meta": "cc means cubic centimetres: the volume an engine's pistons sweep. How it is calculated, what it says about power, fuel use and licences, and its limits.",
+    "body": [
+      {
+        "p": "On a motorcycle, cc stands for cubic centimetres and describes the engine's displacement, which is the total volume swept by all its pistons as they move from the bottom to the top of their cylinders. A 125 cc bike has an engine that displaces 125 cubic centimetres, and a 1,000 cc bike displaces one litre, so the figure is a measure of engine size, not of power or speed on its own."
+      },
+      {
+        "p": "Bigger engines usually make more power and torque, but how a manufacturer tunes the engine matters just as much. That is why two bikes with the same cc can feel completely different, and why licence rules in many countries look at power output as well as engine size."
+      },
+      {
+        "h": "How engine cc is calculated"
+      },
+      {
+        "p": "Displacement comes from three numbers in the spec sheet: the bore (the cylinder's diameter), the stroke (how far the piston travels) and the number of cylinders. The volume of one cylinder is the area of a circle with the bore's diameter multiplied by the stroke. Multiply that by the number of cylinders and you have the engine's cc."
+      },
+      {
+        "ul": [
+          "Formula: cc = 0.7854 × bore² × stroke × cylinders, with bore and stroke in centimetres.",
+          "Single-cylinder example: a 72 mm bore and 61.2 mm stroke gives 0.7854 × 7.2² × 6.12 ≈ 249 cc, which is sold as a 250.",
+          "Four-cylinder example: a 67 mm bore and 42.5 mm stroke gives 0.7854 × 6.7² × 4.25 × 4 ≈ 599 cc, a typical 600 sports bike.",
+          "Cubic inches: American bikes often quote cubic inches. One cubic inch is about 16.39 cc, so a 107 ci engine is roughly 1,753 cc."
+        ]
+      },
+      {
+        "p": "The rounded number on the side panel is marketing. The exact figure in the owner's manual or spec sheet is what matters for insurance, registration and buying the right parts, and the engine type is also coded into the bike's identity number, as our guide on [how to read a motorcycle VIN](/blog/how-to-read-a-motorcycle-vin) explains."
+      },
+      {
+        "h": "What cc tells you, and what it does not"
+      },
+      {
+        "p": "Engine size gives a rough idea of a bike's character and running costs, but it is only one part of the picture. Here is what it generally predicts and where it misleads:"
+      },
+      {
+        "ul": [
+          "Torque: more cc usually means more pulling power at low revs, which helps when carrying a passenger or luggage.",
+          "Power: depends heavily on tuning. A 1,000 cc cruiser might make 60 to 90 hp, while a 1,000 cc superbike can make over 200 hp.",
+          "Weight: bigger engines tend to sit in heavier bikes, though modern middleweights are often lighter than older small bikes.",
+          "Fuel use: larger engines usually use more fuel, but riding style and gearing can matter more than the cc figure.",
+          "Top speed: set mainly by power, gearing and aerodynamics, not by displacement alone."
+        ]
+      },
+      {
+        "h": "Common engine-size classes"
+      },
+      {
+        "p": "Bikes tend to cluster into rough size bands. Exact boundaries vary by country and maker, but this is how riders usually talk about them:"
+      },
+      {
+        "ul": [
+          "50 cc: mopeds and small scooters, often limited to about 45 km/h (28 mph) in Europe.",
+          "125 cc: learner and commuter bikes. In many European countries, an A1 licence covers bikes up to 125 cc and 11 kW.",
+          "250 to 500 cc: beginner and lightweight bikes, popular for new riders and city use.",
+          "600 to 900 cc: middleweights, covering sports, naked and adventure bikes.",
+          "1,000 cc and above: big tourers, cruisers, superbikes and large adventure bikes."
+        ]
+      },
+      {
+        "p": "Licence systems that use power limits, such as Europe's A2 category capped at 35 kW, mean a 650 cc bike can be legal for a newer rider while a smaller but more powerful engine may not be. Always check the power figure as well as the cc before you buy."
+      },
+      {
+        "h": "What engine size means for fuel and running costs"
+      },
+      {
+        "p": "As a rough guide, these are typical real-world fuel figures by engine size for road bikes ridden normally. Your own numbers will vary with speed, load and riding style:"
+      },
+      {
+        "ul": [
+          "125 cc: about 2 to 2.5 litres per 100 km (roughly 95 to 120 mpg UK).",
+          "250 to 500 cc: about 3 to 4.5 litres per 100 km.",
+          "600 to 900 cc: about 4.5 to 6 litres per 100 km.",
+          "1,000 cc and above: about 5.5 to 7.5 litres per 100 km, more if ridden hard."
+        ]
+      },
+      {
+        "p": "Worked example: a 650 cc twin using 4.8 litres per 100 km covers 8,000 km a year, so it burns about 384 litres. The same distance on a 1,200 cc tourer at 6.2 litres per 100 km uses about 496 litres, or 112 litres more a year. Our [fuel consumption calculator](/fuel-consumption-calculator) does this sum for your own bike, and our tips on [getting better fuel economy on a motorcycle](/blog/how-to-get-better-fuel-economy-on-a-motorcycle) show where the biggest savings are."
+      },
+      {
+        "p": "Servicing costs also tend to rise with engine size. More cylinders mean more spark plugs, more valve clearances to check and often more oil. A single might take around 1.5 litres of oil, while a large four can need 3.5 to 4.5 litres. The intervals themselves depend more on the engine design than its size; our [motorcycle service intervals cheat sheet](/blog/motorcycle-service-intervals-cheat-sheet) lists the typical figures, and our explainer on [what the numbers on motorcycle oil mean](/blog/what-do-the-numbers-on-motorcycle-oil-mean) helps you pick the right grade."
+      },
+      {
+        "h": "Common misunderstandings about cc"
+      },
+      {
+        "ul": [
+          "Assuming more cc always means faster. A tuned 600 can outpace a relaxed 1,200 cruiser.",
+          "Comparing two-stroke and four-stroke engines directly. A two-stroke makes more power per cc, so a 125 cc two-stroke can feel like a much larger four-stroke.",
+          "Ignoring weight. A light 400 can be more fun on twisty roads than a heavy 1,000.",
+          "Reading the cc off the side panel for insurance instead of the exact figure on the registration document.",
+          "Thinking electric motorcycles have a cc rating. They do not; they are rated by power in kW and battery capacity in kWh."
+        ]
+      },
+      {
+        "h": "Quick reference: reading engine size on a spec sheet"
+      },
+      {
+        "ul": [
+          "Displacement or capacity: the cc figure, for example 649 cc.",
+          "Bore × stroke: the two measurements that produce it, for example 83 × 60 mm.",
+          "Cylinders and layout: single, parallel twin, V-twin, triple or four.",
+          "Maximum power: in kW or hp, with the rpm it is reached at.",
+          "Maximum torque: in Nm, with its rpm; a lower rpm usually means easier low-speed riding.",
+          "Compression ratio: higher ratios often need higher-octane fuel, so check the manual."
+        ]
+      },
+      {
+        "p": "More plain-English explainers live in the [guides section](/blog/guides). Whatever size engine you ride, the running costs that matter most are the ones you can see, and [MotoLog](/motorcycle-maintenance-app) keeps your mileage and services together with reminders when something is due soon or overdue."
+      },
+      {
+        "p": "If you would like to see what your own bike really costs to run, whatever its cc, you can get MotoLog from the box below."
+      }
+    ]
+  },
+  {
     "slug": "can-you-ride-on-a-plugged-motorcycle-tyre",
     "title": "Can you ride on a plugged motorcycle tyre?",
     "category": "Safety",
